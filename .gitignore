@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+AI_Engineer_Assessment_Sprint 1.docx
