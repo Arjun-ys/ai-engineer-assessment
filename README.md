@@ -176,9 +176,3 @@ The tests cover CSV loading, deterministic query execution, fallback parsing, an
 - Ties are returned in grouped results, but the one-line answer highlights the first sorted row.
 - There is no authentication because this is a local assessment prototype.
 
-## Submission
-
-1. Push this project to GitHub.
-2. Email the repository link to `RajathKumar@dotmappers.in`.
-3. Use subject: `[AI Engineer Assessment] - Arjun YS`.
-4. Be ready to explain the architecture, safety trade-offs, fallback path, and what would change for production scale.
